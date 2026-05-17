@@ -1,4 +1,4 @@
-# Contribution Guide
+# Code Style
 
 This guide defines how to contribute in a startup-friendly but maintainable way.
 
@@ -50,9 +50,9 @@ Recommended:
 
 - Integration tests for critical flows.
 
-## 6. Git and Github
+# 2. Git and Github Guide
 
-### 6.1 Create Branch
+## 2.1 Create Branch
 
 ```bash
 git checkout developer
@@ -60,7 +60,7 @@ git pull origin developer
 git checkout -b feature/<short-description> (or with git switch -c)
 ```
 
-### 6.2 Make Commits
+## 2.2 Make Commits
 
 - Keep commits focused and readable.
 - Use imperative present tense in commit messages.
@@ -74,7 +74,7 @@ add user type
 implemtent auth service
 ```
 
-### 6.3 Push and Create Pull Request
+## 2.3 Push and Create Pull Request
 
 Push:
 ```bash
@@ -88,7 +88,7 @@ Pull Request must include:
 3. Test evidence.
 4. Ticktet mame from Youtrack
 
-### 6.5 Conflict Resolution
+## 2.4 Conflict Resolution
 
 Resolve conflicts if exist:
 
@@ -108,7 +108,7 @@ Then:
 
 After conflicts are resolved, run tests again.
 
-### 6.3 Rebase Policy
+## 2.5 Rebase Policy
 
 - Rebase is allowed and recommended before the first push to keep history clean and reduce unnecessary merge commits.
 
@@ -119,18 +119,7 @@ git checkout feature/<short-description>
 git rebase main
 ```
 
-### 6.6 Squash & Delete Branch Policy
+## 2.6 Squash & Delete Branch Policy
 
 - Squashing before merge is possible, but recommended only when commits are small/noisy and not useful as separate history.
 - Delte feature branch after merge to keep repository clean, but only if it is not needed for future work.
-
-## 7. Quick Checklist
-
-- [ ] Issue exists and planned change is described.
-- [ ] Everything is written in English.
-- [ ] Difficult logic has comments.
-- [ ] Classes and functions are documented.
-- [ ] Naming is clear and descriptive.
-- [ ] Angular structure and file conventions are respected.
-- [ ] Controller -> Service -> Repository is respected.
-- [ ] Tests for changed logic are added and passing.
