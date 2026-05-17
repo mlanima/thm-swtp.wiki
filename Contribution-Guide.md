@@ -50,23 +50,17 @@ Recommended:
 
 - Integration tests for critical flows.
 
-## 6. Git and GitLab Workflow
-
-Before starting implementation, a contributor must first check whether an issue already exists.
-
-- If no issue exists yet, create one first.
-- The issue must clearly describe the planned change (scope, motivation, and expected outcome).
-- The merge request must link to that issue.
+## 6. Git and Github
 
 ### 6.1 Create Branch
 
 ```bash
-git checkout main
-git pull origin main
-git checkout -b feature/<short-description>
+git checkout developer
+git pull origin developer
+git checkout -b feature/<short-description> (or with git switch -c)
 ```
 
-### 6.2 Commit Rules
+### 6.2 Make Commits
 
 - Keep commits focused and readable.
 - Use imperative present tense in commit messages.
@@ -80,35 +74,23 @@ add user type
 implemtent auth service
 ```
 
-### 6.3 Rebase Policy
+### 6.3 Push and Create Pull Request
 
-- Rebase is allowed and recommended before the first push to keep history clean and reduce unnecessary merge commits.
-
-```bash
-git checkout main
-git pull origin main
-git checkout feature/<short-description>
-git rebase main
-```
-
-### 6.4 Open Merge Request
-
+Push:
 ```bash
 git push -u origin feature/<short-description>
 ```
 
-Alternatively, you can create branch from an issue in GitLab and push to that branch.
-
-MR must include:
+Pull Request must include:
 
 1. Clear title and summary.
 2. What changed and why.
 3. Test evidence.
-4. Linked issue/ticket.
+4. Ticktet mame from Youtrack
 
 ### 6.5 Conflict Resolution
 
-If you do not want to rebase, you can update your branch using merge and resolve conflicts the same way.
+Resolve conflicts if exist:
 
 ```bash
 git fetch origin
@@ -125,6 +107,17 @@ Then:
 5. Push branch: `git push`.
 
 After conflicts are resolved, run tests again.
+
+### 6.3 Rebase Policy
+
+- Rebase is allowed and recommended before the first push to keep history clean and reduce unnecessary merge commits.
+
+```bash
+git checkout main
+git pull origin main
+git checkout feature/<short-description>
+git rebase main
+```
 
 ### 6.6 Squash & Delete Branch Policy
 
