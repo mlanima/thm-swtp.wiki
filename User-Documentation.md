@@ -1,6 +1,6 @@
 # This documentation provides a step-by-step tutorial for every feature in IdeaCamp
 
-## Registration and Login
+# Registration and Login
 1. [Open IdeaCamp](https://www.swtp-ss26.de/landing).
 2. Click on "Get Started" or "Login". You will be redirected to the login page.
 3. If you already have an account, enter your username/e-mail and password an click on "Sign In". You will be redirected back to IdeaCamp.
@@ -16,7 +16,7 @@ After logging in, each user has a personal profile page. The profile contains ge
 
 #### Open your profile
 1. Log in to IdeaCamp.
-2. Click on your profile icon in the top-right corner.
+2. Click on your profile icon in the top-right corner or open the sidebar and click on "My profile".
 #### Manage profile information 
 1. Click the edit icon in the profile header to update general information such as your title or location.
 2. Click the edit icon in the "Profile Information" section to update your personal description.
@@ -37,9 +37,12 @@ After logging in, each user has a personal profile page. The profile contains ge
 3. Type your search term in the search bar.
 4. You can use tags for the search. Type in the tag name and click on the found tag below the search bar.
 5. Click on "Users" below the search bar to filter the results by user.
-6. Click on the found user to open the user profile
+6. Click on the found user to open their user profile
 
-## Manage 
+## Follow user
+1. Log in to Ideacamp
+2. Search the user you want to follow (see [Search users](#search-users))
+3. Click on "Follow" to follow the user.
 
 # Project documentation 
 
@@ -76,7 +79,7 @@ Only the project owner is allowed to edit information about the project.
 #### Open your project
 1. Log in to IdeaCamp
 2. Click on "Home" in the Header or open the sidebar and click on "My projects".
-3. Click on "Owned" Search for the project you want to edit and click on it.
+3. Click on "Owned" and click on the project you want to manage.
 #### Manage project information
 1. Click on the edit icon next to "Project information" to edit general information including _project name_, _short description_ and _description_.
 #### Manage project tags
@@ -106,6 +109,7 @@ Project links can be set to public (visible by all users) or private (visible by
 3. All project members will be shown here.
 4. Click on "Invite member" to invite a user to your project. An optional invite message can be entered after selecting the desired user.
 5. Click on "Delete" next to a project member to remove the user from the project.
+6.
 #### Manage project privacy settings
 1. Click on "Settings" in the project page.
 2. Click on "Privacy".
@@ -144,4 +148,12 @@ Project links can be set to public (visible by all users) or private (visible by
 You can mark different projects as a favorite.
 
 1. Log in to IdeaCamp
-2. Search for the project you want to add as a favorite (see [Search projects](#search-projects))
+#### Add project to your favorites
+1. Search for the project you want to add as a favorite (see [Search projects](#search-projects))
+2. You can also add a project to your favorites from the project page. 
+3. Click the "Heart" icon next to the project name to mark the project as a favorite. The "Heart" icon will turn red once favored.
+
+#### Remove project from your favorites
+1.Click the red "Heart" icon next to the project name. The "Heart" icon will turn white once unfavored.
+#### View favorite projects
+1. To view all your favorite projects, open the sidebar and click on "Favorites".
