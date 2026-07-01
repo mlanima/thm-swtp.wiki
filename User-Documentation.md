@@ -20,8 +20,8 @@ To manage your profile:
 4. Click the edit icon in the "Profile Information" section to update your personal description.
 5. Click the edit icon in the "Experience" section to update your experience.
 6. Use the "+" button in the "Tags" section to add tags to your profile.
-6.1 Use the "X" icon next to your already added tag to delete it.
-7. Use the "+ Add" button in the "Links" section to add links to your profile. 
-7.1. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
-8. Save your changes after editing by clicking on the "Save" button. 
-9. Cancel your changes after editing by clicking on the "Cancel" button.
+7. Use the "X" icon next to your already added tag to delete it.
+8. Use the "+ Add" button in the "Links" section to add links to your profile. 
+9. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
+10. Save your changes after editing by clicking on the "Save" button. 
+11. Cancel your changes after editing by clicking on the "Cancel" button.
