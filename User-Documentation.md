@@ -61,20 +61,44 @@ Each user can create projects. You can create projects to share your own ideas a
 
 
 ## Manage project
-Only the project owner is allowed to edit informations about the project.
+Only the project owner is allowed to edit information about the project.
 
 1. Log in to IdeaCamp.
 2. Click on "Home" in the Header or open the sidebar and click on "My projects".
 3. Click on the project you want to edit.
 4. Click on the edit icon next to "Project information" to edit general information including _project name_, _short description_ and _description_.
-#### Add / edit project tags
+#### Manage project tags
 1. Use the "+" button in the "Tags" section to add tags to your project.
 2. Use the "X" icon next to your already added tag to delete it.
-#### Add / edit project links
+#### Manage project links
 1. Use the "+ Add" button in the "Links" section to add links to your profile. Each links must have a _Label_ (e.g. Github) and a _URL_ (e.g. github.com).
 Project links can be set to public (visible by all users) or private (visible by project members).
 2. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
-#### 
+#### Manage project files
+1. Upload a file by clicking on the "+ Upload" button in the "Files" section or by moving a file in the "Drop file here" field.
+2. Use the "X" icon next to a uploaded file to delete the file.
+#### Manage project posts
+1. Click on "Add post".
+2. Enter a title for the post.
+3. Select a format for your post (Markdown / Plain-text)
+4. Enter the post content.
+5. Click on "Publish" to create the post or click on "Cancel" to not create the post.
+6. Use the "trashcan" icon next to the post to delete the post.
+#### Manage project join requests
+1. Click on "Settings" in the project page.
+2. Click on "Join-requests".
+3. All requests to your project will be shown here. You can either accept or reject the request. Accepting the request will add the user as a project member.
+#### Manage project members
+1. Click on "Settings" in the project page.
+2. Click on "Members".
+3. All project members will be shown here.#
+4. Click on "Invite member" to invite a user to your project.
+5. Click on "Delete" next to a project member to remove the user from the project.
+#### Manage project privacy settings
+1. Click on "Settings" in the project page.
+2. Click on "Privacy".
+3. Set project visibility by clicking on the "Public visibility" button.
+4. Click on the "Allow join requests" button to enable / disable join requests to your project.
 
 ## View project participation
 
