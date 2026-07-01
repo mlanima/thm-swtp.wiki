@@ -31,6 +31,14 @@ After logging in, each user has a personal profile page. The profile contains ge
 1. Save your changes after editing by clicking on the "Save" button. 
 2. Cancel your changes while editing by clicking on the "Cancel" button.
 
+# Search users
+1. Open IdeaCamp
+2. Click on "Search" in the header or open the sidebar and click on "Search".
+3. Type your search term in the search bar.
+4. You can use tags for the search. Type in the tag name and click on the found tag below the search bar.
+5. Click on "Users" below the search bar to filter the results by user.
+6. Click on the found user to open the user profile
+
 
 # Project documentation 
 
@@ -107,6 +115,14 @@ Project links can be set to public (visible by all users) or private (visible by
 2. Click on "Danger zone".
 3. Click on "Delete project.
 4. Enter your project name and click on "Delete project" to delete the project. Click on "Cancel" to cancel the deletion.
+
+# Search projects
+1. Open IdeaCamp
+2. Click on "Search" in the header or open the sidebar and click on "Search".
+3. Type your search term in the search bar.
+4. You can use tags for the search. Type in the tag name and click on the found tag below the search bar.
+5. Click on "Projects" below the search bar to filter the results by projects.
+6. Click on the found project to open the project page.
 
 ## View project participation
 
