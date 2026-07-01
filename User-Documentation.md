@@ -32,7 +32,7 @@ After logging in, each user has a personal profile page. The profile contains ge
 2. Cancel your changes while editing by clicking on the "Cancel" button.
 
 ## Search users
-1. Open IdeaCamp
+1. Log in to IdeaCamp
 2. Click on "Search" in the header or open the sidebar and click on "Search".
 3. Type your search term in the search bar.
 4. You can use tags for the search. Type in the tag name and click on the found tag below the search bar.
@@ -74,7 +74,7 @@ Each user can create projects. You can create projects to share your own ideas a
 Only the project owner is allowed to edit information about the project.
 
 #### Open your project
-1. Log in to IdeaCamp.
+1. Log in to IdeaCamp
 2. Click on "Home" in the Header or open the sidebar and click on "My projects".
 3. Click on "Owned" Search for the project you want to edit and click on it.
 #### Manage project information
@@ -118,7 +118,7 @@ Project links can be set to public (visible by all users) or private (visible by
 4. Enter your project name and click on "Delete project" to delete the project. Click on "Cancel" to cancel the deletion.
 
 ## Search projects
-1. Open IdeaCamp
+1. Log in to IdeaCamp
 2. Click on "Search" in the header or open the sidebar and click on "Search".
 3. Type your search term in the search bar.
 4. You can use tags for the search. Type in the tag name and click on the found tag below the search bar.
@@ -135,7 +135,7 @@ Project links can be set to public (visible by all users) or private (visible by
 
 ## Manage project invitations
 
-1. Open IdeaCamp
+1. Log in to IdeaCamp
 2. Click on "Home" in the header or open the sidebar and click on "My projects". 
 3. Click on "Project invitations" to see all your invitations to projects.
 4. Click on "accept" to join the project as a member or on "decline" to reject the invitation.
@@ -143,5 +143,5 @@ Project links can be set to public (visible by all users) or private (visible by
 ## Manage favorite project
 You can mark different projects as a favorite.
 
-1. Open IdeaCamp
-2. Search for the project you want to add as a favorite [See search project](#search-projects)
+1. Log in to IdeaCamp
+2. Search for the project you want to add as a favorite (see [Search projects](#search-projects))
