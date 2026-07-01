@@ -25,3 +25,26 @@ To manage your profile:
 9. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
 10. Save your changes after editing by clicking on the "Save" button. 
 11. Cancel your changes after editing by clicking on the "Cancel" button.
+
+
+## Create a project
+Each user can create projects. You can create projects to share your own ideas and gather members.
+ A project contains following configuration options during creation:
+- General information including _project name_, _short description_, _description.
+- Settings including _project-url_ and _privacy settings_
+- Addable project members
+
+
+1. Log in to IdeaCamp.
+2. Click on "Home" in the Header or open the sidebar and click on "My projects".
+3. Click on "Create project".
+4. Enter a name for your project in "Project name". The name is required.
+5. Enter a short description and a description if needed. Both are optional.
+6. Click on "next".
+7. The project-url is generated on the project name, but it can be changed. Edit it how you like it. You can share your project afterwards with your project url (e.g. swtp-ss26.de/projects/your-project-url).
+8. Set the project visability to public / private by clicking on the button.
+9. Click on "next".
+10. Optionally, you can send invitations to other users by clicking on the "+ Add member" button. Search for the user you want to invite, click on it and click on "add".
+11. Click on "next".
+12. The last tab displays a summary of your project. You can edit any of your entries by navigation to the respective tabs using the "Back" button.
+13. To create the project, click on the "Finish" button. You will be redirected to your project page after a short moment. 
