@@ -14,16 +14,17 @@
 ## Manage Profile
 After logging in, each user has a personal profile page. The profile contains general information about the user, including _username_, _title_, _location_, _follower count_, _profile information_, _experience_, _tags_ and _links_.
 
-#### Manage profile information 
+#### Open your profile
 1. Log in to IdeaCamp.
 2. Click on your profile icon in the top-right corner.
-3. Click the edit icon in the profile header to update general information such as your title or location.
-4. Click the edit icon in the "Profile Information" section to update your personal description.
-5. Click the edit icon in the "Experience" section to update your experience.
-#### Add / edit profile tags
+#### Manage profile information 
+1. Click the edit icon in the profile header to update general information such as your title or location.
+2. Click the edit icon in the "Profile Information" section to update your personal description.
+3. Click the edit icon in the "Experience" section to update your experience.
+#### Manage profile tags
 1. Use the "+" button in the "Tags" section to add tags to your profile.
 2. Use the "X" icon next to your already added tag to delete it.
-#### Add / edit profile links
+#### Manage profile links
 8. Use the "+ Add" button in the "Links" section to add links to your profile. Each links must have a _Label_ (e.g. Github) and a _URL_.
 9. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
 #### Save / cancel edits
@@ -63,10 +64,12 @@ Each user can create projects. You can create projects to share your own ideas a
 ## Manage project
 Only the project owner is allowed to edit information about the project.
 
+#### Open your project
 1. Log in to IdeaCamp.
 2. Click on "Home" in the Header or open the sidebar and click on "My projects".
-3. Click on the project you want to edit.
-4. Click on the edit icon next to "Project information" to edit general information including _project name_, _short description_ and _description_.
+3. Click on "Owned" Search for the project you want to edit and click on it.
+#### Manage project information
+1. Click on the edit icon next to "Project information" to edit general information including _project name_, _short description_ and _description_.
 #### Manage project tags
 1. Use the "+" button in the "Tags" section to add tags to your project.
 2. Use the "X" icon next to your already added tag to delete it.
@@ -99,6 +102,11 @@ Project links can be set to public (visible by all users) or private (visible by
 2. Click on "Privacy".
 3. Set project visibility by clicking on the "Public visibility" button.
 4. Click on the "Allow join requests" button to enable / disable join requests to your project.
+#### Delete project
+1. Click on "Settings" in the project page.
+2. Click on "Danger zone".
+3. Click on "Delete project.
+4. Enter your project name and click on "Delete project" to delete the project. Click on "Cancel" to cancel the deletion.
 
 ## View project participation
 
