@@ -44,6 +44,11 @@ After logging in, each user has a personal profile page. The profile contains ge
 2. Search the user you want to follow (see [Search users](#search-users))
 3. Click on "Follow" to follow the user.
 
+## Change language
+Currently supported languages are german and english.
+1. Click the "DE" button in the header to change the language from german to english.
+2. Click the "EN" button in the header to change the language from english to german.
+
 # Project documentation 
 
 ## Create a project
