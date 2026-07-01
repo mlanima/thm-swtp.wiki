@@ -31,7 +31,7 @@ After logging in, each user has a personal profile page. The profile contains ge
 1. Save your changes after editing by clicking on the "Save" button. 
 2. Cancel your changes while editing by clicking on the "Cancel" button.
 
-# Search users
+## Search users
 1. Open IdeaCamp
 2. Click on "Search" in the header or open the sidebar and click on "Search".
 3. Type your search term in the search bar.
@@ -39,6 +39,7 @@ After logging in, each user has a personal profile page. The profile contains ge
 5. Click on "Users" below the search bar to filter the results by user.
 6. Click on the found user to open the user profile
 
+## Manage 
 
 # Project documentation 
 
@@ -102,8 +103,8 @@ Project links can be set to public (visible by all users) or private (visible by
 #### Manage project members
 1. Click on "Settings" in the project page.
 2. Click on "Members".
-3. All project members will be shown here.#
-4. Click on "Invite member" to invite a user to your project.
+3. All project members will be shown here.
+4. Click on "Invite member" to invite a user to your project. An optional invite message can be entered after selecting the desired user.
 5. Click on "Delete" next to a project member to remove the user from the project.
 #### Manage project privacy settings
 1. Click on "Settings" in the project page.
@@ -116,7 +117,7 @@ Project links can be set to public (visible by all users) or private (visible by
 3. Click on "Delete project.
 4. Enter your project name and click on "Delete project" to delete the project. Click on "Cancel" to cancel the deletion.
 
-# Search projects
+## Search projects
 1. Open IdeaCamp
 2. Click on "Search" in the header or open the sidebar and click on "Search".
 3. Type your search term in the search bar.
@@ -130,3 +131,17 @@ Project links can be set to public (visible by all users) or private (visible by
 2. Click on "Home" in the Header or open the sidebar and click on "My projects".
 3. Click on "Owned" to see all projects where you are the owner
 4. Click on "All projects" to see all projects where you are either the owner or a member.
+
+
+## Manage project invitations
+
+1. Open IdeaCamp
+2. Click on "Home" in the header or open the sidebar and click on "My projects". 
+3. Click on "Project invitations" to see all your invitations to projects.
+4. Click on "accept" to join the project as a member or on "decline" to reject the invitation.
+
+## Manage favorite project
+You can mark different projects as a favorite.
+
+1. Open IdeaCamp
+2. Search for the project you want to add as a favorite [See search project](#Search-projects)
