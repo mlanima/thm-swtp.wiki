@@ -144,4 +144,4 @@ Project links can be set to public (visible by all users) or private (visible by
 You can mark different projects as a favorite.
 
 1. Open IdeaCamp
-2. Search for the project you want to add as a favorite [See search project](#Search-projects)
+2. Search for the project you want to add as a favorite [See search project](#search-projects)
