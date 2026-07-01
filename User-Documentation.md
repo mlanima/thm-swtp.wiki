@@ -109,7 +109,6 @@ Project links can be set to public (visible by all users) or private (visible by
 3. All project members will be shown here.
 4. Click on "Invite member" to invite a user to your project. An optional invite message can be entered after selecting the desired user.
 5. Click on "Delete" next to a project member to remove the user from the project.
-6.
 #### Manage project privacy settings
 1. Click on "Settings" in the project page.
 2. Click on "Privacy".
