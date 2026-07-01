@@ -157,3 +157,7 @@ You can mark different projects as a favorite.
 1.Click the red "Heart" icon next to the project name. The "Heart" icon will turn white once unfavored.
 #### View favorite projects
 1. To view all your favorite projects, open the sidebar and click on "Favorites".
+
+
+
+# Professor documentation
