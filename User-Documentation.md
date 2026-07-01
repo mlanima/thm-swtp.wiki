@@ -25,11 +25,11 @@ After logging in, each user has a personal profile page. The profile contains ge
 1. Use the "+" button in the "Tags" section to add tags to your profile.
 2. Use the "X" icon next to your already added tag to delete it.
 #### Manage profile links
-8. Use the "+ Add" button in the "Links" section to add links to your profile. Each links must have a _Label_ (e.g. Github) and a _URL_.
-9. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
+1. Use the "+ Add" button in the "Links" section to add links to your profile. Each links must have a _Label_ (e.g. Github) and a _URL_.
+2. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
 #### Save / cancel edits
-10. Save your changes after editing by clicking on the "Save" button. 
-11. Cancel your changes while editing by clicking on the "Cancel" button.
+1. Save your changes after editing by clicking on the "Save" button. 
+2. Cancel your changes while editing by clicking on the "Cancel" button.
 
 
 # Project documentation 
