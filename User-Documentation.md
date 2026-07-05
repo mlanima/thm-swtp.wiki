@@ -165,3 +165,11 @@ You can mark different projects as a favorite.
 
 
 # Professor documentation
+## Create professor request
+1. Log in to IdeaCamp
+2. Open the sidebar and click on "Settings" and click on "Become a professor".
+3. Enter your university e-mail address in the field "Email" and short application letter in the field "Reason"
+4. Click on "Send request". You will receive an mail to your provided email.
+5. Open the received mail and click on "Confirm E-Mail". You will be redirected back to IdeaCamp, where you must click on "Confirm email".
+6. After confirming your email, the request will be put under review by a moderator. Please wait until a moderator processed your request.
+
