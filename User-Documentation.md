@@ -51,7 +51,7 @@ Currently supported languages are german and english.
 
 # Project documentation 
 
-## Create a project
+### Create a project
 Each user can create projects. You can create projects to share your own ideas and gather members.
  A project contains following configuration options during creation:
 - General information including _project name_, _short description_, _description.
@@ -78,7 +78,7 @@ Each user can create projects. You can create projects to share your own ideas a
 13. To create the project, click on the "Finish" button. You will be redirected to your project page after a short moment. 
 
 
-## Manage project
+### Manage project
 Only the project owner is allowed to edit information about the project.
 
 #### Open your project
@@ -125,7 +125,7 @@ Project links can be set to public (visible by all users) or private (visible by
 3. Click on "Delete project.
 4. Enter your project name and click on "Delete project" to delete the project. Click on "Cancel" to cancel the deletion.
 
-## Search projects
+### Search projects
 1. Log in to IdeaCamp
 2. Click on "Search" in the header or open the sidebar and click on "Search".
 3. Type your search term in the search bar.
@@ -133,7 +133,7 @@ Project links can be set to public (visible by all users) or private (visible by
 5. Click on "Projects" below the search bar to filter the results by projects.
 6. Click on the found project to open the project page.
 
-## View project participation
+### View project participation
 
 1. Log in to IdeaCamp.
 2. Click on "Home" in the Header or open the sidebar and click on "My projects".
@@ -141,14 +141,14 @@ Project links can be set to public (visible by all users) or private (visible by
 4. Click on "All projects" to see all projects where you are either the owner or a member.
 
 
-## Manage project invitations
+### Manage project invitations
 
 1. Log in to IdeaCamp
 2. Click on "Home" in the header or open the sidebar and click on "My projects". 
 3. Click on "Project invitations" to see all your invitations to projects.
 4. Click on "accept" to join the project as a member or on "decline" to reject the invitation.
 
-## Manage favorite project
+### Manage favorite project
 You can mark different projects as a favorite.
 
 1. Log in to IdeaCamp
@@ -165,7 +165,7 @@ You can mark different projects as a favorite.
 
 
 # Professor documentation
-## Become a professor
+### Become a professor
 1. Log in to IdeaCamp
 2. Open the sidebar and click on "Settings" and click on "Become a professor".
 3. Enter your university e-mail address in the field "Email" and short application letter in the field "Reason"
@@ -177,11 +177,11 @@ You can mark different projects as a favorite.
 
 # Moderator Documentation
 
-## Create Moderator Account
+### Create Moderator Account
 1. tbd
 
 
-## Manage Projects
+### Manage Projects
 1. Select "Project Management" in the Moderator Area or in the Sidebar.
 2. All projects are be displayed in the table.
 
@@ -195,7 +195,7 @@ _Note: Deleted projects cannot be restored. Please be careful._
 2. Enter the name of the project you want to delete in the input field
 3. Click on "Delete" to delete the project or on "Cancel" to stop the deletion.
 
-## Manage Users
+### Manage Users
 1. Select "User Management" in the Moderator Area or in the Sidebar.
 2. All active users are displayed in the tab "Active users" 
 3. All banned users are displayed in the tab "Banned users"
