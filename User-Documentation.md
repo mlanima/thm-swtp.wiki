@@ -31,7 +31,7 @@ After logging in, each user has a personal profile page. The profile contains ge
 1. Save your changes after editing by clicking on the "Save" button. 
 2. Cancel your changes while editing by clicking on the "Cancel" button.
 
-## Search users
+### Search users
 1. Log in to IdeaCamp
 2. Click on "Search" in the header or open the sidebar and click on "Search".
 3. Type your search term in the search bar.
@@ -39,12 +39,12 @@ After logging in, each user has a personal profile page. The profile contains ge
 5. Click on "Users" below the search bar to filter the results by user.
 6. Click on the found user to open their user profile
 
-## Follow user
+### Follow user
 1. Log in to Ideacamp
 2. Search the user you want to follow (see [Search users](#search-users))
 3. Click on "Follow" to follow the user.
 
-## Change language
+### Change language
 Currently supported languages are german and english.
 1. Click the "DE" button in the header to change the language from german to english.
 2. Click the "EN" button in the header to change the language from english to german.
