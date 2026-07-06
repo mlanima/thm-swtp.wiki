@@ -1,4 +1,4 @@
-# This documentation provides a step-by-step tutorial for every feature in IdeaCamp
+**This documentation provides a step-by-step tutorial for every feature in IdeaCamp**
 
 # Registration and Login
 1. [Open IdeaCamp](https://www.swtp-ss26.de/landing).
