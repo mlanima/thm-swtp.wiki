@@ -11,7 +11,7 @@
 
 # User documentation
 
-## Manage Profile
+### Manage Profile
 After logging in, each user has a personal profile page. The profile contains general information about the user, including _username_, _title_, _location_, _follower count_, _profile information_, _experience_, _tags_ and _links_.
 
 #### Open your profile
