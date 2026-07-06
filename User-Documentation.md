@@ -200,7 +200,7 @@ _Note: Deleted projects cannot be restored. Please be careful._
 2. All active users are displayed in the tab "Active users" 
 3. All banned users are displayed in the tab "Banned users"
 
-#### Manage Active Users
+### Manage Active Users
 1. Select the tab "Active users"
 #### Sort Active Users
 1. Active users can be sorted by username, join date, and role. To do so, click on the respective attribute. Sorting can be done in ascending or descending order.
@@ -209,7 +209,7 @@ _Note: Deleted projects cannot be restored. Please be careful._
 2. Optionally, enter a reason for the ban.
 3. Click on "Ban user" to ban the user or on "Cancel" to cancel the ban.
 
-#### Manage Banned Users
+### Manage Banned Users
 1. Select the tab "Banned users"
 #### Sort Banned Users
 1. Banned users can be sorted by username, role, ban date and ban reason. To do so, click on the respective attribute. Sorting can be done in ascending or descending order.
