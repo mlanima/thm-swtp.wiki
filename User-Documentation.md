@@ -165,11 +165,58 @@ You can mark different projects as a favorite.
 
 
 # Professor documentation
-## Create professor request
+## Become a professor
 1. Log in to IdeaCamp
 2. Open the sidebar and click on "Settings" and click on "Become a professor".
 3. Enter your university e-mail address in the field "Email" and short application letter in the field "Reason"
 4. Click on "Send request". You will receive an mail to your provided email.
 5. Open the received mail and click on "Confirm E-Mail". You will be redirected back to IdeaCamp, where you must click on "Confirm email".
 6. After confirming your email, the request will be put under review by a moderator. Please wait until a moderator processed your request.
+
+
+
+# Moderator Documentation
+
+## Create Moderator Account
+1. tbd
+
+
+## Manage Projects
+1. Select "Project Management" in the Moderator Area or in the Sidebar.
+2. All projects are be displayed in the table.
+
+#### Sort Projects
+1. The projects can be sorted by the project name, the creation timestamp and the project status (public/private). Click on the name of the attribute you want to sort. Ascending and descending sorting is possible.
+2. You can also search for project by name. Click on the searchbar above the table and type in your search term.
+
+#### Delete Projects
+_Note: Deleted projects cannot be restored. Please be careful._
+1. Under "Action", click the red trash can icon for the respective project.
+2. Enter the name of the project you want to delete in the input field
+3. Click on "Delete" to delete the project or on "Cancel" to stop the deletion.
+
+## Manage Users
+1. Select "User Management" in the Moderator Area or in the Sidebar.
+2. All active users are displayed in the tab "Active users" 
+3. All banned users are displayed in the tab "Banned users"
+
+#### Manage Active Users
+1. Select the tab "Active users"
+#### Sort Active Users
+1. Active users can be sorted by username, join date, and role. To do so, click on the respective attribute. Sorting can be done in ascending or descending order.
+#### Ban Active Users
+1. Under "Action" click on "Ban" for the respective user.
+2. Optionally, enter a reason for the ban.
+3. Click on "Ban user" to ban the user or on "Cancel" to cancel the ban.
+
+#### Manage Banned Users
+1. Select the tab "Banned users"
+#### Sort Banned Users
+1. Banned users can be sorted by username, role, ban date and ban reason. To do so, click on the respective attribute. Sorting can be done in ascending or descending order.
+#### Unban User
+1. Under "Action" click on "Unban" for the respective user.
+
+
+
+
 
