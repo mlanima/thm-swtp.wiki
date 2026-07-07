@@ -9,6 +9,10 @@
 6. Submit the form to create your account.
 7. After successful registration, you will be redirected back to IdeaCamp.
 
+# Logout
+1. Open the sidebar
+2. Click on "Logout". You will be redirected to the landing page.
+
 # User documentation
 
 ### Manage Profile
