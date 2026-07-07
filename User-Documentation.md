@@ -1,6 +1,8 @@
 **This documentation provides a step-by-step tutorial for every feature in IdeaCamp**
 
-# Registration and Login
+# General Documentation
+
+### Register and Login
 1. [Open IdeaCamp](https://www.swtp-ss26.de/landing).
 2. Click on "Get Started" or "Login". You will be redirected to the login page.
 3. If you already have an account, enter your username/e-mail and password an click on "Sign In". You will be redirected back to IdeaCamp.
@@ -9,11 +11,11 @@
 6. Submit the form to create your account.
 7. After successful registration, you will be redirected back to IdeaCamp.
 
-# Logout
+### Logout
 1. Open the sidebar
 2. Click on "Logout". You will be redirected to the landing page.
 
-# User documentation
+# User Documentation
 
 ### Manage Profile
 After logging in, each user has a personal profile page. The profile contains general information about the user, including _username_, _title_, _location_, _follower count_, _profile information_, _experience_, _tags_ and _links_.
@@ -53,7 +55,7 @@ Currently supported languages are german and english.
 1. Click the "DE" button in the header to change the language from german to english.
 2. Click the "EN" button in the header to change the language from english to german.
 
-# Project documentation 
+# Project Documentation 
 
 ### Create a project
 Each user can create projects. You can create projects to share your own ideas and gather members.
