@@ -37,20 +37,36 @@ After logging in, each user has a personal profile page. The profile contains ge
 1. Save your changes after editing by clicking on the "Save" button. 
 2. Cancel your changes while editing by clicking on the "Cancel" button.
 
-### Search users
-1. Log in to IdeaCamp
+### Search Users
+1. Log in to IdeaCamp.
 2. Click on "Search" in the header or open the sidebar and click on "Search".
 3. Type your search term in the search bar.
 4. You can use tags for the search. Type in the tag name and click on the found tag below the search bar.
 5. Click on "Users" below the search bar to filter the results by user.
 6. Click on the found user to open their user profile
 
-### Follow user
-1. Log in to Ideacamp
-2. Search the user you want to follow (see [Search users](#search-users))
+### Follow User
+1. Log in to Ideacamp.
+2. Search the user you want to follow (see [Search users](#search-users)).
 3. Click on "Follow" to follow the user.
 
-### Change language
+### Add Github Account
+1. Log in to Ideacamp.
+2. Open the sidebar and click on "Settings".
+3. Click on "Github" and then on "Connect Github account".
+4. You will be redirected to the Github Login. Log in with your Github account.
+5. Click on "Authorize".
+6. You will be retirected back to IdeaCamp. You should now see your connected Github account. 
+
+### Add Discord Account
+1. Log in to Ideacamp.
+2. Open the sidebar and click on "Settings".
+3. Click on "Discord" and then on "Connect Discord".
+4. You will be redirected to the Discord Login. Log in with your Discord account.
+5. Click on "Authorize".
+6. You will be retirected back to Ideacamp. You should no see your connected Discord account.
+
+### Change Language
 Currently supported languages are german and english.
 1. Click the "DE" button in the header to change the language from german to english.
 2. Click the "EN" button in the header to change the language from english to german.
@@ -168,6 +184,14 @@ You can mark different projects as a favorite.
 #### View favorite projects
 1. To view all your favorite projects, open the sidebar and click on "Favorites".
 
+### Connect Discord Server to Project
+You need to have your Discord Account linked to your profile. See [Add Discord Account](#add-discord-account)
+1. Open the desired project
+2. Click on "Settings" in the project page and then click on "Discord"
+3. Click on "Connect Discord Server"
+4. You will be redirected to Discord. Select the server you want to connect to your project and click on "Next".
+5. Authorize the needed permissions. You will be redirected back to IdeaCamp after authorizing.
+6. The Bot automatically joins the Discord Server and creates a text-channel called "posts".
 
 
 # Professor documentation
@@ -182,9 +206,16 @@ You can mark different projects as a favorite.
 
 
 # Moderator Documentation
-
+A Keycloak realm is required to assign the moderator role. Follow the documentation [add link later]() to create a realm.
 ### Create Moderator Account
-1. tbd
+1. Log in to the Keycloak Admin console ([Currenty configured here](https://auth.swtp-ss26.de/realms/master/protocol/openid-connect/auth?client_id=security-admin-console&redirect_uri=https%3A%2F%2Fauth.swtp-ss26.de%2Fadmin%2Fmaster%2Fconsole%2F&state=c53f251e-56d0-460b-a382-ebe1f31ab07d&response_mode=query&response_type=code&scope=openid&nonce=4f128495-036c-47f9-8a0d-fac2ed7a371f&code_challenge=gMsrAlXqb_68DVB6vtDu2YLhG9Dy6K14Poavs0tiN-c&code_challenge_method=S256))
+2. Click on "Manage realms"
+3. Select your realm.
+4. Click on "Realm roles", then "Create role"
+5. Enter "MODERATOR" for the role name. You can enter an optional description. Click on "Save".
+6. Click on "Users" and select the user or create a new user
+7. Click on "Role mapping" -> "Assign role" -> Click on "Filter by clients" and selecht "Filter by realm roles" -> Select "MODERATOR"
+8. Click on "Assign"
 
 
 ### Manage Projects
