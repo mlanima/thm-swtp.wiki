@@ -139,8 +139,12 @@ Project links can be set to public (visible by all users) or private (visible by
 2. Enter a title for the post.
 3. Select a format for your post (Markdown / Plain-text)
 4. Enter the post content.
-5. Click on "Publish" to create the post or click on "Cancel" to not create the post.
-6. Use the "trashcan" icon next to the post to delete the post.
+5. Add a picture (optional) by clicking on "Select image", it will be previewed before posting.
+6. Click on "Publish" to create the post or click on "Cancel" to not create the post.
+7. You can also click on "Save as draft" to save the post as a draft.
+8. Published posts can be archived using the "folder" icon on the post.
+9. Use the "trashcan" icon next to the post to delete the post.
+10. Posts which are published, drafted or archived can be shown by clicking on the button for the desired status.
 #### Manage project join requests
 1. Click on "Settings" in the project page.
 2. Click on "Join-requests".
