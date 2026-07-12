@@ -174,17 +174,35 @@ Only the project owner is allowed to edit information about the project.
 3. Click on "Owned" and click on the project you want to manage.
 #### Manage project information
 1. Click on the edit icon next to "Project information" to edit general information including _project name_, _short description_ and _description_.
-#### Manage project tags
+
+#### Manage Project Tags
 1. Use the "+" button in the "Tags" section to add tags to your project.
 2. Use the "X" icon next to your already added tag to delete it.
-#### Manage project links
+
+#### Manage Project Links
 1. Use the "+ Add" button in the "Links" section to add links to your profile. Each links must have a _Label_ (e.g. Github) and a _URL_ (e.g. github.com).
 Project links can be set to public (visible by all users) or private (visible by project members).
 2. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
-#### Manage project files
+
+#### Manage Project Files
 1. Upload a file by clicking on the "+ Upload" button in the "Files" section or by moving a file in the "Drop file here" field.
 2. Use the "X" icon next to a uploaded file to delete the file.
-#### Manage project posts
+
+#### Download Project File
+The visibility of a file may be restricted to project members.
+1. Open the desired project.
+2. Locate the "Files" section.
+3. Click on the download icon next to the desired file.
+4. The file will be downloaded using its original file name.
+
+#### Open Project Discord Server
+The project owner must have connected a Discord server to the project. The Discord link is only displayed to project members.
+1. Open the project.
+2. Click on the Discord button next to the project visibility.
+3. A Discord invitation will be opened in a new browser tab.
+4. Accept the invitation to join the server.
+
+#### Manage Project Post
 1. Click on "Add post".
 2. Enter a title for the post.
 3. Select a format for your post (Markdown / Plain-text)
@@ -239,6 +257,7 @@ Project links can be set to public (visible by all users) or private (visible by
 3. Click on "Project invitations" to see all your invitations to projects.
 4. Click on "accept" to join the project as a member or on "decline" to reject the invitation.
 
+
 ### Manage favorite project
 You can mark different projects as a favorite.
 
@@ -262,6 +281,14 @@ You need to have your Discord Account linked to your profile. See [Add Discord A
 5. Authorize the needed permissions. You will be redirected back to IdeaCamp after authorizing.
 6. The Bot automatically joins the Discord Server and creates a text-channel called "posts".
 
+### Disconnect or Change a Project Discord Server
+Only the project owner can manage the Discord integration.
+1. Open the project.
+2. Click on "Settings".
+3. Select "Discord".
+4. Click on "Disconnect" to remove the current Discord connection.
+5. Optionally you can click on "Change channel" to connect a different Discord channel.
+6. To connect a different Server, see [Connect Discord Server](#connect-discord-server-to-project)
 
 ### Request to Join a Project
 The project must allow join requests. The join button is not available to existing project members or the project owner.
