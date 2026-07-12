@@ -250,15 +250,14 @@ The project owner must have connected a Discord server to the project. The Disco
 4. Click on "All projects" to see all projects where you are either the owner or a member.
 
 
-### Manage project invitations
-
+### Manage Project Invitations
 1. Log in to IdeaCamp
 2. Click on "Home" in the header or open the sidebar and click on "My projects". 
 3. Click on "Project invitations" to see all your invitations to projects.
 4. Click on "accept" to join the project as a member or on "decline" to reject the invitation.
 
 
-### Manage favorite project
+### Manage Favorite Project
 You can mark different projects as a favorite.
 
 1. Log in to IdeaCamp
@@ -267,7 +266,7 @@ You can mark different projects as a favorite.
 2. You can also add a project to your favorites from the project page. 
 3. Click the "Heart" icon next to the project name to mark the project as a favorite. The "Heart" icon will turn red once favored.
 
-#### Remove project from your favorites
+#### Remove Project from your Favorites
 1.Click the red "Heart" icon next to the project name. The "Heart" icon will turn white once unfavored.
 #### View favorite projects
 1. To view all your favorite projects, open the sidebar and click on "Favorites".
@@ -290,13 +289,53 @@ Only the project owner can manage the Discord integration.
 5. Optionally you can click on "Change channel" to connect a different Discord channel.
 6. To connect a different Server, see [Connect Discord Server](#connect-discord-server-to-project)
 
+### Link GitHub Repository to Project
+The project owner must first connect their GitHub account. The owner also needs write access to the repository.
+
+1. Open the desired project.
+2. Click on "Settings".
+3. Select "GitHub".
+4. Enter the repository as owner/repository or as a complete GitHub URL.
+5. Click on "Link repository".
+6. The repository information will be displayed on the project page.
+7. The project page can display the repository description, stars, forks and programming languages.
+
+### Configure a Linked GitHub Repository
+1. Open the project.
+2. Click on "Settings".
+3. Select "GitHub".
+4. Enable "Show README on project page" to display the repository README on the project page.
+5. Enable "Automatically invite new members as GitHub collaborators" to invite future project members to the repository automatically.
+6. Disable either option using the respective switch.
+
+
+### Unlink a GitHub Repository
+1. Open the project.
+2. Click on "Settings".
+3. Select "GitHub".
+4. Click on "Unlink repository".
+5. Confirm the action if required.
+6. The repository itself will not be deleted from GitHub.
+
 ### Request to Join a Project
 The project must allow join requests. The join button is not available to existing project members or the project owner.
 1. Log in to IdeaCamp
-2.Open the desired project.
-3.Click on "Request to join".
-4.Confirm the join request if required.
-5.Wait for the project owner to accept or reject the request.
+2. Open the desired project.
+3. Click on "Request to join".
+4. Confirm the join request if required.
+5. Wait for the project owner to accept or reject the request.
+
+### Transfer Project Ownership
+Only the current project owner can transfer ownership. The new owner must already be a project member.
+1. Open the project.
+2. Click on "Settings".
+3. Select "Danger zone".
+4. Click on "Transfer ownership".
+5. Select the member who should become the new owner.
+6. Click on "Confirm transfer".
+7. The selected member becomes the project owner. The previous owner remains in the project as a regular member.
+
+This action cannot be undone through the same dialog.
 
 # Professor documentation
 ### Become a professor
@@ -307,6 +346,115 @@ The project must allow join requests. The join button is not available to existi
 5. Open the received mail and click on "Confirm E-Mail". You will be redirected back to IdeaCamp, where you must click on "Confirm email".
 6. After confirming your email, the request will be put under review by a moderator. Please wait until a moderator processed your request.
 
+
+
+# Thesis Documentation
+
+### View Your Theses
+Professors can view theses they supervise. Students can view the thesis to which they are assigned.
+1. Log in to IdeaCamp.
+2. Open the sidebar and click on "My theses".
+3. Review the displayed theses.
+4. Click on a thesis to open its thesis page.
+
+An unread indicator may be displayed next to "My theses" when a student has been assigned to a thesis. Opening the page marks the thesis notifications as read.
+
+### Create a Thesis
+Only users with the professor role can create theses.
+A thesis contains a _title_, _short description_, _description_, _unique thesis URL_ and optionally _assigned students_.
+
+1. Log in to IdeaCamp with a professor account.
+2. Open the sidebar and click on "My theses".
+3. Click on "Create thesis".
+
+#### General information
+4. Enter a thesis title. The title is required.
+5. Optionally, enter a short description.
+6. Optionally, enter a detailed description.
+7. Click on "Continue".
+
+#### Thesis settings
+8. Enter or edit the thesis URL.
+9. Wait until IdeaCamp confirms that the URL is available.
+10. Click on "Continue".
+
+The thesis URL may only contain lowercase letters, numbers and hyphens. A hyphen cannot be used at the beginning or end of the URL.
+
+#### Assign students
+11. Click on "Add student".
+12. Search for a student by username.
+13. Select the desired user.
+14. Click on "Add".
+15. Repeat these steps to add further students.
+16. Use the "X" button to remove a selected student before creating the thesis.
+17. Click on "Continue".
+
+A professor cannot be assigned as a student. A student who is already assigned to another thesis cannot be added.
+
+#### Summary
+18. Review the entered information.
+19. Use the "Back" button to correct previous entries.
+20. Click on "Finish" to create the thesis.
+21. You will be redirected to the new thesis page after successful creation.
+
+### View a Thesis
+1. Open "My theses".
+2. Click on the desired thesis.
+3. Review its title, short description and detailed information.
+4. Review the thesis tags.
+5. Review the supervisor and assigned students.
+6. Professors can click on "Settings" to manage the thesis.
+
+### Manage Thesis Information
+Only the supervising professor can edit the thesis information.
+1. Open the desired thesis.
+2. Click on the edit icon next to "Thesis information".
+3. Update the thesis title, short description or description.
+4. Click on "Save" to apply the changes.
+5. Click on "Cancel" to discard the changes.
+
+### Manage Thesis Tags
+Only the supervising professor can manage thesis tags.
+Open the desired thesis.
+
+1. Click on the "+" button in the "Tags" section.
+2. Search for or enter the desired tag.
+3. Add the tag to the thesis.
+4. Click on the "X" icon next to an existing tag to remove it.
+
+### Add a Student to an Existing Thesis
+Only the supervising professor can manage assigned students.
+1. Open the desired thesis.
+2. Click on "Settings".
+3. Select "Students".
+4. Click on "Add student".
+5. Search for the user.
+6. Select the desired user.
+7. The student will be added to the thesis.
+
+A user cannot be added if they are a professor, the thesis supervisor, already assigned to the thesis or assigned to another thesis.
+
+### Remove a Student from a Thesis
+1. Open the desired thesis.
+2. Click on "Settings".
+3. Select "Students".
+4. Click on "Delete" next to the desired student.
+5. Review the confirmation dialog.
+6. Click on "Remove student" to confirm.
+7. Click on "Cancel" to keep the student assigned.
+
+### Delete a Thesis
+Only the supervising professor can delete a thesis.
+_Note: A deleted thesis cannot be restored._
+
+1. Open the desired thesis.
+2. Click on "Settings".
+3. Select "Danger zone".
+4. Click on "Delete thesis".
+5. Enter the thesis title to confirm the deletion.
+6. Click on "Delete thesis".
+7. Click on "Cancel" to stop the deletion.
+Deleting a thesis also removes its student assignments, tags and settings.
 
 
 # Moderator Documentation
@@ -394,7 +542,21 @@ Possible request statuses include _pending_, _waiting for e-mail verification_, 
 4. Click on "Accept" to grant professor rights or on "Reject" to reject the request.
 
 
+### View Audit Logs
+Audit logs provide information about critical moderator actions, including deleted projects or posts, banned or unbanned users and processed professor requests.
 
+1. Open the Moderator Area.
+2. Select "Audit logs" or open the sidebar and click on "Audit logs".
+3. Review the time, action, moderator, affected content and action details.
+4. Use the pagination controls to navigate through additional audit-log entries.
+
+Audit logs can contain the following actions:
+- Project deleted
+- Project post deleted
+- User banned
+- User unbanned
+- Professor request accepted
+- Professor request rejected
 
 
 
