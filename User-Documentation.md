@@ -30,17 +30,17 @@ After logging in, each user has a personal profile page. The profile contains ge
 #### Open your profile
 1. Log in to IdeaCamp.
 2. Click on your profile icon in the top-right corner or open the sidebar and click on "My profile".
-#### Manage profile information 
+#### Manage Profile Information 
 1. Click the edit icon in the profile header to update general information such as your title or location.
 2. Click the edit icon in the "Profile Information" section to update your personal description.
 3. Click the edit icon in the "Experience" section to update your experience.
-#### Manage profile tags
+#### Manage Profile Tags
 1. Use the "+" button in the "Tags" section to add tags to your profile.
 2. Use the "X" icon next to your already added tag to delete it.
-#### Manage profile links
+#### Manage Profile Links
 1. Use the "+ Add" button in the "Links" section to add links to your profile. Each link must have a _Label_ (e.g. GitHub) and a _URL_.
 2. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
-#### Save / cancel edits
+#### Save / Cancel Edits
 1. Save your changes after editing by clicking on the "Save" button. 
 2. Cancel your changes while editing by clicking on the "Cancel" button.
 
@@ -110,7 +110,7 @@ A reconnection may be required if the existing GitHub authorization is no longer
 3. Click on "Discord" and then on "Connect Discord".
 4. You will be redirected to the Discord Login. Log in with your Discord account.
 5. Click on "Authorize".
-6. You will be redirected back to Ideacamp. You should now see your connected Discord account.
+6. You will be redirected back to IdeaCamp. You should now see your connected Discord account.
 
 ### Disconnect Discord Account
 1. Log in to IdeaCamp.
@@ -184,13 +184,13 @@ Currently supported languages are German and English.
 ### Create a project
 Each user can create projects. You can create projects to share your own ideas and gather members.
  A project contains following configuration options during creation:
-- General information including _project name_, _short description_, _description.
+- General information including the _project name_, _short description_, _description.
 - Settings including _project-url_ and _privacy settings_
-- Addable project members
+- Optional project members
 
 
 1. Log in to IdeaCamp.
-2. Click on "Home" in the Header or open the sidebar and click on "My projects".
+2. Click on "Home" in the header or open the sidebar and click on "My projects".
 3. Click on "Create project".
 #### General information
 4. Enter a name for your project in "Project name". The name is required.
@@ -198,7 +198,7 @@ Each user can create projects. You can create projects to share your own ideas a
 6. Click on "Next".
 #### Settings
 7. The project-url is generated based on the project name, but it can be changed. Edit it how you like it. You can share your project afterwards with your project url (for example swtp-ss26.de/project/your-project-url).
-8. Set the project visibility to public / private by clicking on the button.
+8. Set the project visibility to public or private by clicking on the button.
 9. Click on "Next".
 #### Project members
 10. Optionally, you can send invitations to other users by clicking on the "+ Add member" button. Search for the user you want to invite, click on it and click on "Add".
@@ -213,7 +213,7 @@ Only the project owner is allowed to edit information about the project.
 
 #### Open your project
 1. Log in to IdeaCamp
-2. Click on "Home" in the Header or open the sidebar and click on "My projects".
+2. Click on "Home" in the header or open the sidebar and click on "My projects".
 3. Click on "Owned" and click on the project you want to manage.
 #### Manage project information
 1. Click on the edit icon next to "Project information" to edit general information including _project name_, _short description_ and _description_.
@@ -261,13 +261,13 @@ The project owner must have connected a Discord server to the project. The Disco
 #### Manage Project Post
 1. Click on "Add post".
 2. Enter a title for the post.
-3. Select a format for your post (Markdown / Plain-text)
+3. Select a format for your post (Markdown / plain text)
 4. Enter the post content.
 5. Add a picture (optional) by clicking on "Select image", it will be previewed before posting.
 6. Click on "Publish" to create the post or click on "Cancel" to not create the post.
 7. Click on "Save as draft" (only functions the first time when clicking on "Add post") to save the post as a draft.
 8. Published posts can be archived using the "folder" icon on the post.
-9. Use the "trashcan" icon next to the post to delete the post.
+9. Use the "trash can" icon next to the post to delete the post.
 10. Posts which are published, drafted or archived can be shown by clicking on the button for the desired status.
 
 #### Format a Project Post with Markdown
@@ -303,25 +303,25 @@ Only the project owner can edit project posts.
 5. Repeat this step to display further posts.
 
 #### Manage Project Join Requests
-1. Click on "Settings" in the project page.
+1. Click on "Settings" on the project page.
 2. Click on "Join-requests".
 3. All requests to your project will be shown here. You can either accept or reject the request. Accepting the request will add the user as a project member.
 
 #### Manage Project Members
-1. Click on "Settings" in the project page.
+1. Click on "Settings" on the project page.
 2. Click on "Members".
 3. All project members will be shown here.
 4. Click on "Invite member" to invite a user to your project. An optional invite message can be entered after selecting the desired user.
 5. Click on "Delete" next to a project member to remove the user from the project.
 
 #### Manage Project Privacy Settings
-1. Click on "Settings" in the project page.
+1. Click on "Settings" on the project page.
 2. Click on "Privacy".
 3. Set project visibility by clicking on the "Public visibility" button.
-4. Click on the "Allow join requests" button to enable / disable join requests to your project.
+4. Click on the "Allow join requests" button to enable or disable join requests to your project.
 
 #### Delete Project
-1. Click on "Settings" in the project page.
+1. Click on "Settings" on the project page.
 2. Click on "Danger zone".
 3. Click on "Delete project".
 4. Enter your project name and click on "Delete project" to delete the project. Click on "Cancel" to cancel the deletion.
@@ -337,7 +337,7 @@ Only the project owner can edit project posts.
 ### View project participation
 
 1. Log in to IdeaCamp.
-2. Click on "Home" in the Header or open the sidebar and click on "My projects".
+2. Click on "Home" in the header or open the sidebar and click on "My projects".
 3. Click on "Owned" to see all projects where you are the owner
 4. Click on "All projects" to see all projects where you are either the owner or a member.
 
@@ -367,7 +367,7 @@ You can mark different projects as a favorite.
 ### Connect Discord Server to Project
 You need to have your Discord Account linked to your profile. See [Add Discord Account](#add-discord-account)
 1. Open the desired project
-2. Click on "Settings" in the project page and then click on "Discord"
+2. Click on "Settings" on the project page and then click on "Discord"
 3. Click on "Connect Discord Server"
 4. You will be redirected to Discord. Select the server you want to connect to your project and click on "Next".
 5. Authorize the needed permissions. You will be redirected back to IdeaCamp after authorizing.
@@ -437,7 +437,7 @@ This action cannot be undone through the same dialog.
 3. Enter your university e-mail address in the field "Email" and short application message in the field "Reason"
 4. Click on "Send request". You will receive an e-mail at the provided address.
 5. Open the received mail and click on "Confirm E-Mail". You will be redirected back to IdeaCamp, where you must click on "Confirm email".
-6. After confirming your email, the request will be put under review by a moderator. Please wait until a moderator has processed your request.
+6. After confirming your e-mail, the request will be put under review by a moderator. Please wait until a moderator has processed your request.
 
 
 
