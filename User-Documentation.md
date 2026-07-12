@@ -297,6 +297,16 @@ Reports can be _Open_, _In review_, _Resolved_ or _Dismissed_.
 4. You can also dismiss a report by clicking on the three dots (...) under the column "Actions". After clicking the dots, select "Dismiss".
 
 
+### Manage Professor Requests
+Possible request statuses include _pending_, _waiting for e-mail verification_, _accepted_, _rejected_, and _expired_.
+1. Log in to IdeaCamp and open the Moderator Area.
+2. Select "Professor Management" or open the sidebar and click on "Professor Management".
+3. Review the requesting user, verified e-mail address, message and request status.
+4. Click on "Accept" to grant professor rights or on "Reject" to reject the request.
+
+
+
+
 
 
 
