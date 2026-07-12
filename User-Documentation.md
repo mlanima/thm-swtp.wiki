@@ -60,7 +60,7 @@ After logging in, each user has a personal profile page. The profile contains ge
 ### Unfollow User
 1. Log in to IdeaCamp
 2. Search the user you want to unfollow
-3. Hover over the "Following button". The text should change to "Unfollow". Click on it to unfollow the user.
+3. Hover over the "Following" button. The text should change to "Unfollow". Click on it to unfollow the user.
 
 
 ### Report Content
@@ -76,13 +76,13 @@ Users can report other users, projects and individual project posts.
 Available report reasons include spam, harassment, hate speech, inappropriate content, violence or threats, self-harm, personal data, copyright infringement, misinformation, fraud or impersonation and other.
 The same content cannot be reported more than once for the same reason by the same user.
 
-### Add Github Account
-1. Log in to Ideacamp.
+### Add GitHub Account
+1. Log in to IdeaCamp.
 2. Open the sidebar and click on "Settings".
-3. Click on "Github" and then on "Connect Github account".
-4. You will be redirected to the Github Login. Log in with your Github account.
+3. Click on "GitHub" and then on "Connect GitHub account".
+4. You will be redirected to the GitHub Login. Log in with your GitHub account.
 5. Click on "Authorize".
-6. You will be retirected back to IdeaCamp. You should now see your connected Github account. 
+6. You will be redirected back to IdeaCamp. You should now see your connected GitHub account. 
 
 ### Disconnect GitHub Account
 Repositories already linked to projects remain linked after disconnecting the GitHub account. You must reconnect your account before linking new repositories.
@@ -110,7 +110,7 @@ A reconnection may be required if the existing GitHub authorization is no longer
 3. Click on "Discord" and then on "Connect Discord".
 4. You will be redirected to the Discord Login. Log in with your Discord account.
 5. Click on "Authorize".
-6. You will be retirected back to Ideacamp. You should now see your connected Discord account.
+6. You will be redirected back to Ideacamp. You should now see your connected Discord account.
 
 ### Disconnect Discord Account
 1. Log in to IdeaCamp
@@ -169,7 +169,7 @@ Currently supported languages are German and English.
 2. Open the sidebar and click on "Settings".
 3. Select "Contact".
 4. Click on "Send email" to open the default e-mail application.
-5. You can also click on "Copy email" to copy contact address.
+5. You can also click on "Copy email" to copy the contact address.
 
 
 ### View Legal Notice
@@ -223,7 +223,7 @@ Only the project owner is allowed to edit information about the project.
 2. Use the "X" icon next to your already added tag to delete it.
 
 #### Manage Project Links
-1. Use the "+ Add" button in the "Links" section to add links to your project. Each link must have a _Label_ (e.g. Github) and a _URL_ (e.g. github.com).
+1. Use the "+ Add" button in the "Links" section to add links to your project. Each link must have a _Label_ (e.g. GitHub) and a _URL_ (e.g. github.com).
 Project links can be set to public (visible by all users) or private (visible by project members).
 2. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
 
@@ -548,6 +548,7 @@ _Note: A deleted thesis cannot be restored._
 5. Enter the thesis title to confirm the deletion.
 6. Click on "Delete thesis".
 7. Click on "Cancel" to stop the deletion.
+
 Deleting a thesis also removes its student assignments, tags and settings.
 
 
