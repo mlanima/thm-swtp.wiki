@@ -57,6 +57,25 @@ After logging in, each user has a personal profile page. The profile contains ge
 2. Search the user you want to follow (see [Search users](#search-users)).
 3. Click on "Follow" to follow the user.
 
+### Unfollow User
+1. Log in to IdeaCamp
+2. Search the user you want to unfollow
+3. Hover over the "Following button". The text should change to "Unfollow". Click on it to unfollow the user.
+
+
+### Report Content
+Users can report other users, projects and individual project posts.
+1. Log in to IdeaCamp.
+2. Open the user profile, project or project post you want to report.
+3. Click on the "Report" (red flag icon)
+4. Select a reason for the report.
+5. Optionally, enter a comment with additional information.
+6. Click on "Submit Report".
+7. A confirmation will be displayed after the report has been submitted.
+
+Available report reasons include spam, harassment, hate speech, inappropriate content, violence or threats, self-harm, personal data, copyright infringement, misinformation, fraud or impersonation and other.
+The same content cannot be reported more than once for the same reason by the same user.
+
 ### Add Github Account
 1. Log in to Ideacamp.
 2. Open the sidebar and click on "Settings".
@@ -65,6 +84,14 @@ After logging in, each user has a personal profile page. The profile contains ge
 5. Click on "Authorize".
 6. You will be retirected back to IdeaCamp. You should now see your connected Github account. 
 
+### Disconnect GitHub Account
+1. Log in to IdeaCamp.
+2. Open the sidebar and click on "Settings".
+3. Select "GitHub".
+4. Click on "Disconnect".
+5.
+
+
 ### Add Discord Account
 1. Log in to Ideacamp.
 2. Open the sidebar and click on "Settings".
@@ -72,6 +99,13 @@ After logging in, each user has a personal profile page. The profile contains ge
 4. You will be redirected to the Discord Login. Log in with your Discord account.
 5. Click on "Authorize".
 6. You will be retirected back to Ideacamp. You should no see your connected Discord account.
+
+### Disconnect Discord Account
+1. Log in to IdeaCamp
+2. Open the sidebar and click on "Settings".
+3. Select "Discord".
+4. Click on "Disconnect".
+5. Your Discord account will no longer be connected to IdeaCamp.
 
 ### Use the Dashboard
 The dashboard provides an overview of your current projects and recent project posts.
@@ -85,6 +119,22 @@ The dashboard provides an overview of your current projects and recent project p
 Currently supported languages are german and english.
 1. Click the "DE" button in the header to change the language from german to english.
 2. Click the "EN" button in the header to change the language from english to german.
+
+
+### Contact IdeaCamp Team
+1. Log in to IdeaCamp.
+2. Open the sidebar and click on "Settings".
+3. Select "Contact".
+4. Click on "Send email" to open the default e-mail application.
+5. You can also click on "Copy email" to copy contact address.
+
+
+### View Legal Notice
+1. Open the sidebar and click on "Settings".
+2. Select "Legal notice".
+3. The legal information about IdeaCamp will be displayed. 
+
+
 
 # Project Documentation 
 
@@ -212,6 +262,14 @@ You need to have your Discord Account linked to your profile. See [Add Discord A
 5. Authorize the needed permissions. You will be redirected back to IdeaCamp after authorizing.
 6. The Bot automatically joins the Discord Server and creates a text-channel called "posts".
 
+
+### Request to Join a Project
+The project must allow join requests. The join button is not available to existing project members or the project owner.
+1. Log in to IdeaCamp
+2.Open the desired project.
+3.Click on "Request to join".
+4.Confirm the join request if required.
+5.Wait for the project owner to accept or reject the request.
 
 # Professor documentation
 ### Become a professor
