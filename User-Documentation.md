@@ -254,6 +254,36 @@ _Note: Deleted projects cannot be restored. Please be careful._
 1. Under "Action" click on "Unban" for the respective user.
 
 
+### Manage Reports
+1. Open the Moderator Area.
+2. Select "Report Management" or open the sidebar and click on "Report Management".
+3. Use the filters and sorting options to find a report.
+4. Click on a report to view its details.
+5. You can additionally click on the link below "Reported Content" to view the reported content.
+
+#### Update Report Status
+Reports can be _Open_, _In review_, _Resolved_ or _Dismissed_.
+1. Open the report details.
+2. Optionally enter an internal moderator message.
+3. Select the new status by clicking on the desired status.
+4. You can also update the status by clicking on the three dots (...) under the column "Actions"
+
+#### Delete Reported Content
+1. Open the report detail page for the relevant report.
+2. Review the reported user, project or project post.
+3. Select the available action (users can be banned, project and project posts can be deleted).
+4. Confirm the deletion or ban.
+5. Resolve the related reports if required.
+
+#### Dismiss a Report
+1. Open the report details
+2. Optionally enter an internal moderator message.
+3. Select "Dismissed" as the new status
+4. You can also dismiss a report by clicking on the three dots (...) under the column "Actions". After clicking the dots, select "Dismiss".
+
+
+
+
 
 
 
