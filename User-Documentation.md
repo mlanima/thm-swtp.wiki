@@ -3,7 +3,7 @@
 # General Documentation
 
 ### Register and Login
-1. [Open IdeaCamp](https://www.swtp-ss2sear6.de/landing).
+1. [Open IdeaCamp](https://www.swtp-ss26.de/landing).
 2. Click on "Get Started" or "Login". You will be redirected to the login page.
 3. If you already have an account, enter your username/e-mail and password and click on "Sign In". You will be redirected back to IdeaCamp.
 4. If you do not have an account yet, click on "Register".
@@ -238,6 +238,19 @@ The visibility of a file may be restricted to project members.
 3. Click on the download icon next to the desired file.
 4. The file will be downloaded using its original file name.
 
+#### Manage Project File Visibility
+Only the project owner can change the visibility of project files.
+
+A public file can be viewed and downloaded by all users who can access the project. A private file is only available to project members.
+
+1. Open the desired project.
+2. Locate the "Files" section.
+3. Before uploading a file, click on the visibility button next to "+ Upload" to select "Public" or "Private".
+4. Upload the file.
+5. To change the visibility of an existing file, hover over the file.
+6. Click on the globe or lock icon next to the file.
+7. The file visibility will change between public and private.
+
 #### Open Project Discord Server
 The project owner must have connected a Discord server to the project. The Discord link is only displayed to project members.
 1. Open the project.
@@ -257,6 +270,13 @@ The project owner must have connected a Discord server to the project. The Disco
 9. Use the "trashcan" icon next to the post to delete the post.
 10. Posts which are published, drafted or archived can be shown by clicking on the button for the desired status.
 
+#### Format a Project Post with Markdown
+1. Create or edit a project post.
+2. Select "Markdown" as the content format.
+3. Use the formatting toolbar to insert bold text, italic text, headings, lists, links or quotes.
+4. Enter or update the post content.
+5. Publish the post or save it as a draft.
+
 #### Edit Project Post
 Only the project owner can edit project posts.
 
@@ -267,13 +287,20 @@ Only the project owner can edit project posts.
 5. Save the changes.
 6. Cancel the edit to discard your changes.
 
-#### Publish a Draft
+#### Publish a Draft Project Post
 1. Open the desired project.
 2. Select the "Drafts" tab in the posts section.
 3. Locate the draft you want to publish.
 4. Click on the publish icon.
 5. Confirm the action if required.
 6. The post will be moved to the published posts.
+
+#### Show More Project Posts
+1. Open the desired project.
+2. Scroll to the bottom of the posts section.
+3. If more than three posts are available, click on "Load more".
+4. Three additional project posts will be displayed.
+5. Repeat this step to display further posts.
 
 #### Manage Project Join Requests
 1. Click on "Settings" in the project page.
