@@ -3,7 +3,7 @@
 # General Documentation
 
 ### Register and Login
-1. [Open IdeaCamp](https://www.swtp-ss26.de/landing).
+1. [Open IdeaCamp](https://www.swtp-ss2sear6.de/landing).
 2. Click on "Get Started" or "Login". You will be redirected to the login page.
 3. If you already have an account, enter your username/e-mail and password and click on "Sign In". You will be redirected back to IdeaCamp.
 4. If you do not have an account yet, click on "Register".
@@ -18,9 +18,9 @@
 # User Documentation
 
 ### Complete the Onboarding
-The Onboarding will be shown on your first login.
+The onboarding will be shown on your first login.
 1. Log in to IdeaCamp
-2. Click on "Remind me later" or on the "X" to close the onboarding. The onboarding will be shown again on the next log in.
+2. Click on "Remind me later" or on the "X" to close the onboarding. The onboarding will be shown again on the next login.
 3. To complete the onboarding, read through the information by clicking on "Next".
 4. Click on "Finish" to finish the onboarding. The onboarding will _not_ be shown again.
 
@@ -91,9 +91,17 @@ Repositories already linked to projects remain linked after disconnecting the Gi
 2. Open the sidebar and click on "Settings".
 3. Select "GitHub".
 4. Click on "Disconnect".
-5.Confirm the disconnection in the displayed dialog.
+5. Confirm the disconnection in the displayed dialog.
 
+### Reconnect GitHub Account
+A reconnection may be required if the existing GitHub authorization is no longer valid.
 
+1. Log in to IdeaCamp.
+2. Open the sidebar and click on "Settings".
+3. Select "GitHub".
+4. Click on "Reconnect".
+5. Authorize IdeaCamp on GitHub again.
+6. You will be redirected back to IdeaCamp.
 
 
 ### Add Discord Account
@@ -113,13 +121,42 @@ Repositories already linked to projects remain linked after disconnecting the Gi
 
 ### Use the Dashboard
 The dashboard provides an overview of your current projects and recent project posts.
+
 1. Log in to IdeaCamp.
 2. Open the sidebar and click on "Dashboard".
-3. Click on "Project invitations" to see your project invitations.
-4. Click on "Recent Posts" to see recent posts of projects you participate in.
-5. Click on "Recent" to see your recently viewed projects in which you participate in.
-6. If you are a professor, use the "Current theses" section to open one of your theses.
-7. Click on a section header to expand or collapse the respective section.
+3. Use the "Project invitations" section to view your pending project invitations.
+4. Click on "Accept" to join an invited project or on "Decline" to reject the invitation.
+5. Use the "Recent Posts" section to view the latest posts from projects you own or participate in.
+6. Use the "Recent" section to view your projects, ordered by when you last viewed them.
+7. Click on a project in the "Recent" section to open it.
+8. Click on the heart icon next to a project to add it to or remove it from your favorites.
+9. If you are a professor, use the "My theses" section to view and open the theses you supervise.
+10. Click on the header of the "Recent Posts", "Recent" or "My theses" section to expand or collapse it.
+
+
+### Use Advanced Search Filters
+The available filters depend on whether you are searching for users or projects.
+
+1. Log in to IdeaCamp.
+2. Open "Search".
+3. Select either "Users" or "Projects".
+4. Open or use the available filter options.
+5. Select the desired filters. Search results will be updated accordingly.
+
+When searching for projects, you can filter for:
+- Projects with open positions
+- Projects that allow join requests
+- Creation date
+
+When searching for users, you can filter for:
+- Professors
+- Registration date
+
+The available date ranges include:
+- Any time
+- Last 7 days
+- Last 30 days
+- Last year
 
 ### Change Language
 Currently supported languages are German and English.
@@ -158,14 +195,14 @@ Each user can create projects. You can create projects to share your own ideas a
 #### General information
 4. Enter a name for your project in "Project name". The name is required.
 5. Enter a short description and a description if needed. Both are optional.
-6. Click on "next".
+6. Click on "Next".
 #### Settings
 7. The project-url is generated based on the project name, but it can be changed. Edit it how you like it. You can share your project afterwards with your project url (for example swtp-ss26.de/project/your-project-url).
 8. Set the project visibility to public / private by clicking on the button.
-9. Click on "next".
+9. Click on "Next".
 #### Project members
-10. Optionally, you can send invitations to other users by clicking on the "+ Add member" button. Search for the user you want to invite, click on it and click on "add".
-11. Click on "next".
+10. Optionally, you can send invitations to other users by clicking on the "+ Add member" button. Search for the user you want to invite, click on it and click on "Add".
+11. Click on "Next".
 #### Summary 
 12. The last tab displays a summary of your project. You can edit any of your entries by navigating to the respective tabs using the "Back" button.
 13. To create the project, click on the "Finish" button. You will be redirected to your project page after a short moment. 
@@ -186,7 +223,7 @@ Only the project owner is allowed to edit information about the project.
 2. Use the "X" icon next to your already added tag to delete it.
 
 #### Manage Project Links
-1. Use the "+ Add" button in the "Links" section to add links to your project. Each links must have a _Label_ (e.g. Github) and a _URL_ (e.g. github.com).
+1. Use the "+ Add" button in the "Links" section to add links to your project. Each link must have a _Label_ (e.g. Github) and a _URL_ (e.g. github.com).
 Project links can be set to public (visible by all users) or private (visible by project members).
 2. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
 
@@ -219,25 +256,47 @@ The project owner must have connected a Discord server to the project. The Disco
 8. Published posts can be archived using the "folder" icon on the post.
 9. Use the "trashcan" icon next to the post to delete the post.
 10. Posts which are published, drafted or archived can be shown by clicking on the button for the desired status.
-#### Manage project join requests
+
+#### Edit Project Post
+Only the project owner can edit project posts.
+
+1. Open the desired project.
+2. Locate the post you want to edit.
+3. Click on the edit icon next to the post.
+4. Update the title, content, content format or image.
+5. Save the changes.
+6. Cancel the edit to discard your changes.
+
+#### Publish a Draft
+1. Open the desired project.
+2. Select the "Drafts" tab in the posts section.
+3. Locate the draft you want to publish.
+4. Click on the publish icon.
+5. Confirm the action if required.
+6. The post will be moved to the published posts.
+
+#### Manage Project Join Requests
 1. Click on "Settings" in the project page.
 2. Click on "Join-requests".
 3. All requests to your project will be shown here. You can either accept or reject the request. Accepting the request will add the user as a project member.
-#### Manage project members
+
+#### Manage Project Members
 1. Click on "Settings" in the project page.
 2. Click on "Members".
 3. All project members will be shown here.
 4. Click on "Invite member" to invite a user to your project. An optional invite message can be entered after selecting the desired user.
 5. Click on "Delete" next to a project member to remove the user from the project.
-#### Manage project privacy settings
+
+#### Manage Project Privacy Settings
 1. Click on "Settings" in the project page.
 2. Click on "Privacy".
 3. Set project visibility by clicking on the "Public visibility" button.
 4. Click on the "Allow join requests" button to enable / disable join requests to your project.
-#### Delete project
+
+#### Delete Project
 1. Click on "Settings" in the project page.
 2. Click on "Danger zone".
-3. Click on "Delete project.
+3. Click on "Delete project".
 4. Enter your project name and click on "Delete project" to delete the project. Click on "Cancel" to cancel the deletion.
 
 ### Search projects
@@ -260,7 +319,7 @@ The project owner must have connected a Discord server to the project. The Disco
 1. Log in to IdeaCamp
 2. Click on "Home" in the header or open the sidebar and click on "My projects". 
 3. Click on "Project invitations" to see all your invitations to projects.
-4. Click on "accept" to join the project as a member or on "decline" to reject the invitation.
+4. Click on "Accept" to join the project as a member or on "Decline" to reject the invitation.
 
 
 ### Manage Favorite Project
@@ -273,7 +332,8 @@ You can mark different projects as a favorite.
 3. Click the "Heart" icon next to the project name to mark the project as a favorite. The "Heart" icon will turn red once favored.
 
 #### Remove Project from your Favorites
-1.Click the red "Heart" icon next to the project name. The "Heart" icon will turn white once unfavored.
+1. Click the red "Heart" icon next to the project name. The "Heart" icon will turn white once unfavored.
+
 #### View favorite projects
 1. To view all your favorite projects, open the sidebar and click on "Favorites".
 
@@ -348,7 +408,7 @@ This action cannot be undone through the same dialog.
 1. Log in to IdeaCamp
 2. Open the sidebar and click on "Settings" and click on "Become a professor".
 3. Enter your university e-mail address in the field "Email" and short application letter in the field "Reason"
-4. Click on "Send request". You will receive an e-mail to your provided email.
+4. Click on "Send request". You will receive an e-mail at the provided email.
 5. Open the received mail and click on "Confirm E-Mail". You will be redirected back to IdeaCamp, where you must click on "Confirm email".
 6. After confirming your email, the request will be put under review by a moderator. Please wait until a moderator has processed your request.
 
@@ -465,9 +525,9 @@ Deleting a thesis also removes its student assignments, tags and settings.
 
 
 # Moderator Documentation
-A Keycloak realm is required to assign the moderator role. Follow the documentation [add link later]() to create a realm.
+A Keycloak realm is required to assign the moderator role. Follow the documentation [Keycloak setup and configuration](https://github.com/mlanima/thm-swtp/blob/developer/docs/Keycloak%20-%20Setup%20%26%20Konfiguration.md) to create a realm.
 ### Create Moderator Account
-1. Log in to the Keycloak Admin console [Currently configured here](auth.swtp-ss26.de)
+1. Open the [Keycloak Admin Console](https://auth.swtp-ss26.de/admin/).
 2. Click on "Manage realms"
 3. Select your realm.
 4. Click on "Realm roles", then "Create role"
