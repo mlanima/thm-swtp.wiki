@@ -53,7 +53,7 @@ After logging in, each user has a personal profile page. The profile contains ge
 6. Click on the found user to open their user profile
 
 ### Follow User
-1. Log in to Ideacamp.
+1. Log in to IdeaCamp.
 2. Search the user you want to follow (see [Search users](#search-users)).
 3. Click on "Follow" to follow the user.
 
@@ -113,7 +113,7 @@ A reconnection may be required if the existing GitHub authorization is no longer
 6. You will be redirected back to Ideacamp. You should now see your connected Discord account.
 
 ### Disconnect Discord Account
-1. Log in to IdeaCamp
+1. Log in to IdeaCamp.
 2. Open the sidebar and click on "Settings".
 3. Select "Discord".
 4. Click on "Disconnect".
@@ -160,8 +160,8 @@ The available date ranges include:
 
 ### Change Language
 Currently supported languages are German and English.
-1. Click the "DE" button in the header to change the language from german to english.
-2. Click the "EN" button in the header to change the language from english to german.
+1. Click the "DE" button in the header to change the language from German to English.
+2. Click the "EN" button in the header to change the language from English to German.
 
 
 ### Contact IdeaCamp Team
@@ -371,7 +371,7 @@ You need to have your Discord Account linked to your profile. See [Add Discord A
 3. Click on "Connect Discord Server"
 4. You will be redirected to Discord. Select the server you want to connect to your project and click on "Next".
 5. Authorize the needed permissions. You will be redirected back to IdeaCamp after authorizing.
-6. The Bot automatically joins the Discord Server and creates a text-channel called "posts".
+6. The bot automatically joins the Discord server and creates a text-channel called "posts".
 
 ### Disconnect or Change a Project Discord Server
 Only the project owner can manage the Discord integration.
@@ -380,7 +380,7 @@ Only the project owner can manage the Discord integration.
 3. Select "Discord".
 4. Click on "Disconnect" to remove the current Discord connection.
 5. Optionally you can click on "Change channel" to connect a different Discord channel.
-6. To connect a different Server, see [Connect Discord Server](#connect-discord-server-to-project)
+6. To connect a different server, see [Connect Discord Server](#connect-discord-server-to-project)
 
 ### Link GitHub Repository to Project
 The project owner must first connect their GitHub account. The owner also needs write access to the repository.
