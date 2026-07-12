@@ -183,9 +183,9 @@ Currently supported languages are German and English.
 
 ### Create a project
 Each user can create projects. You can create projects to share your own ideas and gather members.
- A project contains following configuration options during creation:
-- General information including the _project name_, _short description_, _description.
-- Settings including _project-url_ and _privacy settings_
+A project contains the following configuration options during creation:
+- General information, including the _project name_, _short description_ and _description_
+- Settings, including the _project URL_ and _privacy settings_
 - Optional project members
 
 
@@ -197,7 +197,7 @@ Each user can create projects. You can create projects to share your own ideas a
 5. Enter a short description and a description if needed. Both are optional.
 6. Click on "Next".
 #### Settings
-7. The project-url is generated based on the project name, but it can be changed. Edit it how you like it. You can share your project afterwards with your project url (for example swtp-ss26.de/project/your-project-url).
+7. The project-url is generated based on the project name, but it can be changed. Edit it how you like it. You can share your project using its URL (for example swtp-ss26.de/project/your-project-url).
 8. Set the project visibility to public or private by clicking on the button.
 9. Click on "Next".
 #### Project members
@@ -208,10 +208,10 @@ Each user can create projects. You can create projects to share your own ideas a
 13. To create the project, click on the "Finish" button. You will be redirected to your project page after a short moment. 
 
 
-### Manage project
+### Manage a Project
 Only the project owner is allowed to edit information about the project.
 
-#### Open your project
+#### Open Your Project
 1. Log in to IdeaCamp
 2. Click on "Home" in the header or open the sidebar and click on "My projects".
 3. Click on "Owned" and click on the project you want to manage.
@@ -223,7 +223,7 @@ Only the project owner is allowed to edit information about the project.
 2. Use the "X" icon next to your already added tag to delete it.
 
 #### Manage Project Links
-1. Use the "+ Add" button in the "Links" section to add links to your project. Each link must have a _Label_ (e.g. GitHub) and a _URL_ (e.g. github.com).
+1. Use the "+ Add" button in the "Links" section to add links to your project. Each link must have a _Label_ (e.g. GitHub) and a _URL_ (e.g. https://github.com).
 Project links can be set to public (visible by all users) or private (visible by project members).
 2. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
 
@@ -268,7 +268,7 @@ The project owner must have connected a Discord server to the project. The Disco
 7. Click on "Save as draft" (only functions the first time when clicking on "Add post") to save the post as a draft.
 8. Published posts can be archived using the "folder" icon on the post.
 9. Use the "trash can" icon next to the post to delete the post.
-10. Posts which are published, drafted or archived can be shown by clicking on the button for the desired status.
+10. Posts that are published, drafted or archived can be shown by clicking on the button for the desired status.
 
 #### Format a Project Post with Markdown
 1. Create or edit a project post.
@@ -283,7 +283,7 @@ Only the project owner can edit project posts.
 1. Open the desired project.
 2. Locate the post you want to edit.
 3. Click on the edit icon next to the post.
-4. Update the title, content, content format or image.
+4. Update the title, content, content format or attached image.
 5. Save the changes.
 6. Cancel the edit to discard your changes.
 
@@ -326,7 +326,7 @@ Only the project owner can edit project posts.
 3. Click on "Delete project".
 4. Enter your project name and click on "Delete project" to delete the project. Click on "Cancel" to cancel the deletion.
 
-### Search projects
+### Search Projects
 1. Log in to IdeaCamp
 2. Click on "Search" in the header or open the sidebar and click on "Search".
 3. Type your search term in the search bar.
@@ -334,7 +334,7 @@ Only the project owner can edit project posts.
 5. Click on "Projects" below the search bar to filter the results by projects.
 6. Click on the found project to open the project page.
 
-### View project participation
+### View Project Participation
 
 1. Log in to IdeaCamp.
 2. Click on "Home" in the header or open the sidebar and click on "My projects".
@@ -371,7 +371,7 @@ You need to have your Discord Account linked to your profile. See [Add Discord A
 3. Click on "Connect Discord Server"
 4. You will be redirected to Discord. Select the server you want to connect to your project and click on "Next".
 5. Authorize the needed permissions. You will be redirected back to IdeaCamp after authorizing.
-6. The bot automatically joins the Discord server and creates a text-channel called "posts".
+6. The bot joins the selected Discord server, finds or creates a text channel named "#posts" and configures its permissions.
 
 ### Disconnect or Change a Project Discord Server
 Only the project owner can manage the Discord integration.
@@ -434,7 +434,7 @@ This action cannot be undone through the same dialog.
 ### Become a professor
 1. Log in to IdeaCamp
 2. Open the sidebar and click on "Settings" and click on "Become a professor".
-3. Enter your university e-mail address in the field "Email" and short application message in the field "Reason"
+3. Enter your university e-mail address in the "Email" field and a short application message in the "Reason" field.
 4. Click on "Send request". You will receive an e-mail at the provided address.
 5. Open the received mail and click on "Confirm E-Mail". You will be redirected back to IdeaCamp, where you must click on "Confirm email".
 6. After confirming your e-mail, the request will be put under review by a moderator. Please wait until a moderator has processed your request.
