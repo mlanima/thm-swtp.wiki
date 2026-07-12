@@ -17,6 +17,13 @@
 
 # User Documentation
 
+### Complete the Onboarding
+The Onboarding will be shown on your first log in.
+1. Log in to IdeaCamp
+2. Click on "Remind me later" or on the "X" to close the onboarding. The onboarding will be shown again on the next log in.
+3. To complete the onboarding, read through the information by clicking on "Next".
+4. Click on "Finish" to finish the onboarding. The onboarding will _not_ be shown again.
+
 ### Manage Profile
 After logging in, each user has a personal profile page. The profile contains general information about the user, including _username_, _title_, _location_, _follower count_, _profile information_, _experience_, _tags_ and _links_.
 
@@ -65,6 +72,14 @@ After logging in, each user has a personal profile page. The profile contains ge
 4. You will be redirected to the Discord Login. Log in with your Discord account.
 5. Click on "Authorize".
 6. You will be retirected back to Ideacamp. You should no see your connected Discord account.
+
+### Use the Dashboard
+The dashboard provides an overview of your current projects and recent project posts.
+1. Log in to IdeaCamp.
+2. Open the sidebar and click on "Dashboard".
+3. Click on "Project invitations" to see your project invitations.
+4. Click on "Recent Posts" to see recent posts of projects your participate in.
+5. Click on "Recent" to see your recent viewed projects in which you participate in.
 
 ### Change Language
 Currently supported languages are german and english.
