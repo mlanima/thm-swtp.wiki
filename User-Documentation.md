@@ -467,7 +467,7 @@ Deleting a thesis also removes its student assignments, tags and settings.
 # Moderator Documentation
 A Keycloak realm is required to assign the moderator role. Follow the documentation [add link later]() to create a realm.
 ### Create Moderator Account
-1. Log in to the Keycloak Admin console ([Currently configured here](https://auth.swtp-ss26.de/realms/master/protocol/openid-connect/auth?client_id=security-admin-console&redirect_uri=https%3A%2F%2Fauth.swtp-ss26.de%2Fadmin%2Fmaster%2Fconsole%2F&state=c53f251e-56d0-460b-a382-ebe1f31ab07d&response_mode=query&response_type=code&scope=openid&nonce=4f128495-036c-47f9-8a0d-fac2ed7a371f&code_challenge=gMsrAlXqb_68DVB6vtDu2YLhG9Dy6K14Poavs0tiN-c&code_challenge_method=S256))
+1. Log in to the Keycloak Admin console ([Currently configured here](auth.swtp-ss26.de))
 2. Click on "Manage realms"
 3. Select your realm.
 4. Click on "Realm roles", then "Create role"
