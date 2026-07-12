@@ -70,7 +70,7 @@ Users can report other users, projects and individual project posts.
 3. Click on the "Report" (red flag icon)
 4. Select a reason for the report.
 5. Optionally, enter a comment with additional information.
-6. Click on "Submit Report".
+6. Click on "Submit report".
 7. A confirmation will be displayed after the report has been submitted.
 
 Available report reasons include spam, harassment, hate speech, inappropriate content, violence or threats, self-harm, personal data, copyright infringement, misinformation, fraud or impersonation and other.
@@ -434,8 +434,8 @@ This action cannot be undone through the same dialog.
 ### Become a professor
 1. Log in to IdeaCamp
 2. Open the sidebar and click on "Settings" and click on "Become a professor".
-3. Enter your university e-mail address in the field "Email" and short application letter in the field "Reason"
-4. Click on "Send request". You will receive an e-mail at the provided email.
+3. Enter your university e-mail address in the field "Email" and short application message in the field "Reason"
+4. Click on "Send request". You will receive an e-mail at the provided address.
 5. Open the received mail and click on "Confirm E-Mail". You will be redirected back to IdeaCamp, where you must click on "Confirm email".
 6. After confirming your email, the request will be put under review by a moderator. Please wait until a moderator has processed your request.
 
