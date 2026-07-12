@@ -5,9 +5,9 @@
 ### Register and Login
 1. [Open IdeaCamp](https://www.swtp-ss26.de/landing).
 2. Click on "Get Started" or "Login". You will be redirected to the login page.
-3. If you already have an account, enter your username/e-mail and password an click on "Sign In". You will be redirected back to IdeaCamp.
+3. If you already have an account, enter your username/e-mail and password and click on "Sign In". You will be redirected back to IdeaCamp.
 4. If you do not have an account yet, click on "Register".
-5. Fill in the registration from with your personal information.
+5. Fill in the registration form with your personal information.
 6. Submit the form to create your account.
 7. After successful registration, you will be redirected back to IdeaCamp.
 
@@ -18,7 +18,7 @@
 # User Documentation
 
 ### Complete the Onboarding
-The Onboarding will be shown on your first log in.
+The Onboarding will be shown on your first login.
 1. Log in to IdeaCamp
 2. Click on "Remind me later" or on the "X" to close the onboarding. The onboarding will be shown again on the next log in.
 3. To complete the onboarding, read through the information by clicking on "Next".
@@ -38,7 +38,7 @@ After logging in, each user has a personal profile page. The profile contains ge
 1. Use the "+" button in the "Tags" section to add tags to your profile.
 2. Use the "X" icon next to your already added tag to delete it.
 #### Manage profile links
-1. Use the "+ Add" button in the "Links" section to add links to your profile. Each links must have a _Label_ (e.g. Github) and a _URL_.
+1. Use the "+ Add" button in the "Links" section to add links to your profile. Each link must have a _Label_ (e.g. GitHub) and a _URL_.
 2. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
 #### Save / cancel edits
 1. Save your changes after editing by clicking on the "Save" button. 
@@ -85,20 +85,24 @@ The same content cannot be reported more than once for the same reason by the sa
 6. You will be retirected back to IdeaCamp. You should now see your connected Github account. 
 
 ### Disconnect GitHub Account
+Repositories already linked to projects remain linked after disconnecting the GitHub account. You must reconnect your account before linking new repositories.
+
 1. Log in to IdeaCamp.
 2. Open the sidebar and click on "Settings".
 3. Select "GitHub".
 4. Click on "Disconnect".
-5.
+5.Confirm the disconnection in the displayed dialog.
+
+
 
 
 ### Add Discord Account
-1. Log in to Ideacamp.
+1. Log in to IdeaCamp.
 2. Open the sidebar and click on "Settings".
 3. Click on "Discord" and then on "Connect Discord".
 4. You will be redirected to the Discord Login. Log in with your Discord account.
 5. Click on "Authorize".
-6. You will be retirected back to Ideacamp. You should no see your connected Discord account.
+6. You will be retirected back to Ideacamp. You should now see your connected Discord account.
 
 ### Disconnect Discord Account
 1. Log in to IdeaCamp
@@ -112,11 +116,13 @@ The dashboard provides an overview of your current projects and recent project p
 1. Log in to IdeaCamp.
 2. Open the sidebar and click on "Dashboard".
 3. Click on "Project invitations" to see your project invitations.
-4. Click on "Recent Posts" to see recent posts of projects your participate in.
-5. Click on "Recent" to see your recent viewed projects in which you participate in.
+4. Click on "Recent Posts" to see recent posts of projects you participate in.
+5. Click on "Recent" to see your recently viewed projects in which you participate in.
+6. If you are a professor, use the "Current theses" section to open one of your theses.
+7. Click on a section header to expand or collapse the respective section.
 
 ### Change Language
-Currently supported languages are german and english.
+Currently supported languages are German and English.
 1. Click the "DE" button in the header to change the language from german to english.
 2. Click the "EN" button in the header to change the language from english to german.
 
@@ -154,14 +160,14 @@ Each user can create projects. You can create projects to share your own ideas a
 5. Enter a short description and a description if needed. Both are optional.
 6. Click on "next".
 #### Settings
-7. The project-url is generated on the project name, but it can be changed. Edit it how you like it. You can share your project afterwards with your project url (e.g. swtp-ss26.de/projects/your-project-url).
-8. Set the project visability to public / private by clicking on the button.
+7. The project-url is generated based on the project name, but it can be changed. Edit it how you like it. You can share your project afterwards with your project url (for example swtp-ss26.de/project/your-project-url).
+8. Set the project visibility to public / private by clicking on the button.
 9. Click on "next".
 #### Project members
 10. Optionally, you can send invitations to other users by clicking on the "+ Add member" button. Search for the user you want to invite, click on it and click on "add".
 11. Click on "next".
 #### Summary 
-12. The last tab displays a summary of your project. You can edit any of your entries by navigation to the respective tabs using the "Back" button.
+12. The last tab displays a summary of your project. You can edit any of your entries by navigating to the respective tabs using the "Back" button.
 13. To create the project, click on the "Finish" button. You will be redirected to your project page after a short moment. 
 
 
@@ -180,13 +186,13 @@ Only the project owner is allowed to edit information about the project.
 2. Use the "X" icon next to your already added tag to delete it.
 
 #### Manage Project Links
-1. Use the "+ Add" button in the "Links" section to add links to your profile. Each links must have a _Label_ (e.g. Github) and a _URL_ (e.g. github.com).
+1. Use the "+ Add" button in the "Links" section to add links to your project. Each links must have a _Label_ (e.g. Github) and a _URL_ (e.g. github.com).
 Project links can be set to public (visible by all users) or private (visible by project members).
 2. Use the "Pencil" icon next to your already added link to edit it. To delete a link, click on the "X" icon next to it.
 
 #### Manage Project Files
 1. Upload a file by clicking on the "+ Upload" button in the "Files" section or by moving a file in the "Drop file here" field.
-2. Use the "X" icon next to a uploaded file to delete the file.
+2. Use the "X" icon next to an uploaded file to delete the file.
 
 #### Download Project File
 The visibility of a file may be restricted to project members.
@@ -342,9 +348,9 @@ This action cannot be undone through the same dialog.
 1. Log in to IdeaCamp
 2. Open the sidebar and click on "Settings" and click on "Become a professor".
 3. Enter your university e-mail address in the field "Email" and short application letter in the field "Reason"
-4. Click on "Send request". You will receive an mail to your provided email.
+4. Click on "Send request". You will receive an e-mail to your provided email.
 5. Open the received mail and click on "Confirm E-Mail". You will be redirected back to IdeaCamp, where you must click on "Confirm email".
-6. After confirming your email, the request will be put under review by a moderator. Please wait until a moderator processed your request.
+6. After confirming your email, the request will be put under review by a moderator. Please wait until a moderator has processed your request.
 
 
 
@@ -407,6 +413,7 @@ A professor cannot be assigned as a student. A student who is already assigned t
 
 ### Manage Thesis Information
 Only the supervising professor can edit the thesis information.
+
 1. Open the desired thesis.
 2. Click on the edit icon next to "Thesis information".
 3. Update the thesis title, short description or description.
@@ -415,12 +422,12 @@ Only the supervising professor can edit the thesis information.
 
 ### Manage Thesis Tags
 Only the supervising professor can manage thesis tags.
-Open the desired thesis.
 
-1. Click on the "+" button in the "Tags" section.
-2. Search for or enter the desired tag.
-3. Add the tag to the thesis.
-4. Click on the "X" icon next to an existing tag to remove it.
+1. Open the desired thesis.
+2. Click on the "+" button in the "Tags" section.
+3. Search for or enter the desired tag.
+4. Add the tag to the thesis.
+5. Click on the "X" icon next to an existing tag to remove it.
 
 ### Add a Student to an Existing Thesis
 Only the supervising professor can manage assigned students.
@@ -460,23 +467,23 @@ Deleting a thesis also removes its student assignments, tags and settings.
 # Moderator Documentation
 A Keycloak realm is required to assign the moderator role. Follow the documentation [add link later]() to create a realm.
 ### Create Moderator Account
-1. Log in to the Keycloak Admin console ([Currenty configured here](https://auth.swtp-ss26.de/realms/master/protocol/openid-connect/auth?client_id=security-admin-console&redirect_uri=https%3A%2F%2Fauth.swtp-ss26.de%2Fadmin%2Fmaster%2Fconsole%2F&state=c53f251e-56d0-460b-a382-ebe1f31ab07d&response_mode=query&response_type=code&scope=openid&nonce=4f128495-036c-47f9-8a0d-fac2ed7a371f&code_challenge=gMsrAlXqb_68DVB6vtDu2YLhG9Dy6K14Poavs0tiN-c&code_challenge_method=S256))
+1. Log in to the Keycloak Admin console ([Currently configured here](https://auth.swtp-ss26.de/realms/master/protocol/openid-connect/auth?client_id=security-admin-console&redirect_uri=https%3A%2F%2Fauth.swtp-ss26.de%2Fadmin%2Fmaster%2Fconsole%2F&state=c53f251e-56d0-460b-a382-ebe1f31ab07d&response_mode=query&response_type=code&scope=openid&nonce=4f128495-036c-47f9-8a0d-fac2ed7a371f&code_challenge=gMsrAlXqb_68DVB6vtDu2YLhG9Dy6K14Poavs0tiN-c&code_challenge_method=S256))
 2. Click on "Manage realms"
 3. Select your realm.
 4. Click on "Realm roles", then "Create role"
 5. Enter "MODERATOR" for the role name. You can enter an optional description. Click on "Save".
 6. Click on "Users" and select the user or create a new user
-7. Click on "Role mapping" -> "Assign role" -> Click on "Filter by clients" and selecht "Filter by realm roles" -> Select "MODERATOR"
+7. Click on "Role mapping" -> "Assign role" -> Click on "Filter by clients" and select "Filter by realm roles" -> Select "MODERATOR"
 8. Click on "Assign"
 
 
 ### Manage Projects
 1. Select "Project Management" in the Moderator Area or in the Sidebar.
-2. All projects are be displayed in the table.
+2. All projects are displayed in the table.
 
 #### Sort Projects
 1. The projects can be sorted by the project name, the creation timestamp and the project status (public/private). Click on the name of the attribute you want to sort. Ascending and descending sorting is possible.
-2. You can also search for project by name. Click on the searchbar above the table and type in your search term.
+2. You can also search for a project by name. Click on the search bar above the table and type in your search term.
 
 #### Delete Projects
 _Note: Deleted projects cannot be restored. Please be careful._
